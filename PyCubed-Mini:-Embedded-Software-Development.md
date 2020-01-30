@@ -1,6 +1,6 @@
 ## **Introduction**
 
-This wiki page documents how to get setup with basic functionality on the PyCubed Mini board. The content on this page has been modified/inspired by Max's work on the PyCubed board. The first thing you should do is to _throughly_ review Max's quick start guide here: [quickstart.pycubed.org](quickstart.pycubed.org)
+This wiki page documents how to get setup with basic functionality on the PyCubed Mini board. The content on this page has been inspired by/copied from Max's work on the PyCubed board. The first thing you should do is to _throughly_ review Max's quick start guide here: [quickstart.pycubed.org](quickstart.pycubed.org)
 
 ## Accessing the Board
 
